@@ -1,0 +1,4 @@
+{
+  "assistant": { "port": 7001, "label": "Assistant agent" },
+  "researcher": { "port": 7002, "label": "Research agent" }
+}
